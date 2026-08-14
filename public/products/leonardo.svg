@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="leo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14133B"/>
+      <stop offset="100%" stop-color="#070617"/>
+    </linearGradient>
+    <linearGradient id="leo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3366"/>
+      <stop offset="50%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#leo-bg)" stroke="#3730A3" stroke-width="1.5"/>
+  <!-- Leonardo Stylized Mask / Creative Prism -->
+  <polygon points="60,22 88,44 78,86 42,86 32,44" fill="none" stroke="url(#leo-grad)" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="60,36 76,52 60,74 44,52" fill="url(#leo-grad)"/>
+  <circle cx="60" cy="54" r="5" fill="#FFFFFF"/>
+</svg>

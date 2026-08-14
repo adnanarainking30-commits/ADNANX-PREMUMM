@@ -1,0 +1,6 @@
+{
+  "name": "ADNANX PREMIUM",
+  "description": "Premium digital store for AI tools, video creation software, subscriptions and digital services with instant WhatsApp order fulfillment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

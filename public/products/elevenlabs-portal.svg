@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="elp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06281E"/>
+      <stop offset="100%" stop-color="#02120D"/>
+    </linearGradient>
+    <linearGradient id="elp-bars" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#elp-bg)" stroke="#065F46" stroke-width="1.5"/>
+  <!-- ElevenLabs portal sound waves -->
+  <rect x="30" y="46" width="8" height="28" rx="4" fill="url(#elp-bars)"/>
+  <rect x="45" y="32" width="8" height="56" rx="4" fill="url(#elp-bars)"/>
+  <rect x="60" y="24" width="8" height="72" rx="4" fill="url(#elp-bars)"/>
+  <rect x="75" y="38" width="8" height="44" rx="4" fill="url(#elp-bars)"/>
+  <rect x="90" y="50" width="8" height="20" rx="4" fill="url(#elp-bars)"/>
+  <rect x="34" y="96" width="52" height="14" rx="4" fill="#059669"/>
+  <text x="60" y="106.5" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="8.5" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">PORTAL</text>
+</svg>

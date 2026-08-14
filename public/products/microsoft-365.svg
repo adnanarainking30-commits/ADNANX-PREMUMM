@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ms-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#ms-bg)" stroke="#334155" stroke-width="1.5"/>
+  <!-- Microsoft 4-color grid tiles -->
+  <rect x="34" y="30" width="23" height="23" rx="3" fill="#F25022"/>
+  <rect x="63" y="30" width="23" height="23" rx="3" fill="#7FBA00"/>
+  <rect x="34" y="59" width="23" height="23" rx="3" fill="#00A4EF"/>
+  <rect x="63" y="59" width="23" height="23" rx="3" fill="#FFB900"/>
+  <!-- 365 text label -->
+  <rect x="32" y="94" width="56" height="14" rx="4" fill="#0284C7"/>
+  <text x="60" y="104.5" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="9" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">365 + 1TB</text>
+</svg>

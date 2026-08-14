@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="g-gemini" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="30%" stop-color="#9B72CB"/>
+      <stop offset="70%" stop-color="#D96570"/>
+      <stop offset="100%" stop-color="#F2A600"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#g-bg)" stroke="#334155" stroke-width="1.5"/>
+  <!-- 4-pointed Gemini Star / Sparkle -->
+  <path d="M60 22 C60 41 45 56 26 60 C45 64 60 79 60 98 C60 79 75 64 94 60 C75 56 60 41 60 22 Z" fill="url(#g-gemini)"/>
+  <circle cx="86" cy="34" r="5" fill="#60A5FA" opacity="0.9"/>
+  <circle cx="34" cy="86" r="3.5" fill="#F59E0B" opacity="0.9"/>
+</svg>

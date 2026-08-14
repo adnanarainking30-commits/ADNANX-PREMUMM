@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="nf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="nf-ribbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E50914"/>
+      <stop offset="100%" stop-color="#B20710"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#nf-bg)" stroke="#262626" stroke-width="1.5"/>
+  <!-- Netflix iconic bold 'N' ribbon -->
+  <g>
+    <!-- Left vertical bar -->
+    <rect x="36" y="24" width="15" height="72" fill="#B20710"/>
+    <!-- Right vertical bar -->
+    <rect x="69" y="24" width="15" height="72" fill="#B20710"/>
+    <!-- Diagonal cross ribbon -->
+    <polygon points="36,24 51,24 84,96 69,96" fill="url(#nf-ribbon)"/>
+  </g>
+  <text x="60" y="107" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="8.5" fill="#E50914" text-anchor="middle" letter-spacing="2">4K ULTRA HD</text>
+</svg>

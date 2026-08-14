@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="li-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A66C2"/>
+      <stop offset="100%" stop-color="#004182"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#li-bg)"/>
+  <!-- LinkedIn 'in' typography -->
+  <circle cx="42" cy="40" r="6" fill="#FFFFFF"/>
+  <rect x="36" y="52" width="12" height="38" rx="2" fill="#FFFFFF"/>
+  <path d="M58 52 L70 52 L70 58 C73 53 79 50 86 50 C96 50 102 56 102 68 L102 90 L90 90 L90 70 C90 64 88 60 82 60 C76 60 70 65 70 72 L70 90 L58 90 Z" fill="#FFFFFF"/>
+  <!-- Golden Premium badge bar -->
+  <rect x="28" y="98" width="64" height="12" rx="3" fill="#D97706"/>
+  <text x="60" y="107" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="7.5" fill="#FEF3C7" text-anchor="middle" letter-spacing="1">PREMIUM</text>
+</svg>

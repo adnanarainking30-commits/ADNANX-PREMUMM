@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Allow: /products/
+Allow: /ai-tools
+Allow: /ai-video-tools
+Allow: /ai-voice-tools
+Allow: /design-tools
+Allow: /education-tools
+Allow: /streaming-services
+Allow: /digital-subscriptions
+Allow: /digital-services
+Allow: /about
+Allow: /support
+
+# Disallow private and administrative routes
+Disallow: /admin
+Disallow: /?view=admin
+Disallow: /?view=checkout
+Disallow: /?view=orders
+
+Sitemap: https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/sitemap.xml

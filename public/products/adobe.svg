@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ad-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A0808"/>
+      <stop offset="100%" stop-color="#140202"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#ad-bg)" stroke="#7F1D1D" stroke-width="1.5"/>
+  <!-- Adobe iconic 'A' ribbon symbol -->
+  <g fill="#FA0F00">
+    <polygon points="30,26 48,26 30,94"/>
+    <polygon points="90,26 72,26 90,94"/>
+    <polygon points="63,58 74,94 56,94 50,78 63,58"/>
+  </g>
+</svg>
