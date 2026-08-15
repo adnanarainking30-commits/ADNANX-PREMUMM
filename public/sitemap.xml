@@ -11,13 +11,13 @@
   </url>
   
   <url>
-    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/?view=products</loc>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- High-Intent Search Pages -->
+  <!-- High-Intent Category & Search Pages -->
   <url>
     <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/ai-tools</loc>
     <lastmod>2026-08-14</lastmod>
@@ -33,14 +33,85 @@
   </url>
 
   <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/ai-voice-tools</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/design-tools</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/education-tools</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/streaming-services</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/digital-subscriptions</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/digital-services</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/about</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/support</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 22 Products List -->
+  <url>
     <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/google-ai-pro</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://cdn.simpleicons.org/google/4285F4</image:loc>
+      <image:loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/google-ai-pro.svg</image:loc>
       <image:title>Google AI Pro digital subscription</image:title>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/lovable-lite</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/replit-core</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 
   <url>
@@ -49,9 +120,55 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://cdn.simpleicons.org/google/4285F4</image:loc>
+      <image:loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/veo-3-ultra.svg</image:loc>
       <image:title>Veo 3 AI video tool</image:title>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/veo-3-extension-base</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/kling-ai</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/leonardo-ai</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/elevenlabs-creator</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/elevenlabs-creator.svg</image:loc>
+      <image:title>ElevenLabs AI voice tool</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/elevenlabs-portal</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/vidiq-max</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 
   <url>
@@ -60,8 +177,85 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://cdn.simpleicons.org/bytedance/000000</image:loc>
+      <image:loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/capcut.svg</image:loc>
       <image:title>CapCut Pro subscription</image:title>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/adobe-creative-cloud</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/canva-admin-panel</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/canva-invitation</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/duolingo-super</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/linkedin-premium</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/microsoft-365</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/zoom-pro</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/youtube-premium</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/netflix</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/amazon-prime</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://ais-dev-kkdd2nk5d6buagwkbvapqg-829023077451.asia-east1.run.app/products/spotify-premium</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>

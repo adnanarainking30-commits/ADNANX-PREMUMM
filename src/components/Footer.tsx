@@ -102,50 +102,66 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </ul>
           </div>
 
-          {/* Categories */}
+          {/* Categories & Intent Pages */}
           <div>
             <h4 className="font-heading font-black text-slate-900 dark:text-white uppercase text-xs tracking-wider mb-3">
-              Categories
+              Tools & Categories
             </h4>
             <ul className="space-y-2 text-xs font-semibold">
               <li>
                 <button
-                  onClick={() => onNavigate('products', 'ai-pro')}
+                  onClick={() => onNavigate('ai-tools')}
                   className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
                 >
-                  🤖 AI Pro
+                  🤖 AI Tools & Coding
                 </button>
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('products', 'ai-video-creation')}
+                  onClick={() => onNavigate('ai-video-tools')}
                   className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
                 >
-                  🎬 AI Video & Creation
+                  🎬 AI Video Tools
                 </button>
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('products', 'design-editing')}
+                  onClick={() => onNavigate('ai-voice-tools')}
                   className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
                 >
-                  🎨 Design & Editing
+                  🎙️ AI Voice & Audio Tools
                 </button>
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('products', 'pro-education')}
+                  onClick={() => onNavigate('design-tools')}
                   className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
                 >
-                  📚 Pro & Education
+                  🎨 Design & Editing Software
                 </button>
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('products', 'streaming')}
+                  onClick={() => onNavigate('education-tools')}
                   className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
                 >
-                  🎵 Streaming
+                  📚 Education & Pro Tools
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => onNavigate('streaming-services')}
+                  className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
+                >
+                  🎵 Streaming Services
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => onNavigate('digital-subscriptions')}
+                  className="text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 transition-colors cursor-pointer text-left"
+                >
+                  ⭐ Digital Subscriptions
                 </button>
               </li>
             </ul>
@@ -176,6 +192,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </div>
           </div>
 
+        </div>
+
+        {/* Reseller Disclaimer */}
+        <div className="py-5 border-b border-slate-200 dark:border-slate-800/80 text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed text-center sm:text-left">
+          <p>
+            <span className="font-bold text-slate-700 dark:text-slate-300">Disclaimer: </span>
+            ADNANX PREMIUM is an independent digital services reseller/store. Product names and trademarks belong to their respective owners. We are not affiliated with or endorsed by third-party brands unless explicitly stated.
+          </p>
         </div>
 
         {/* Bottom Copyright Bar */}

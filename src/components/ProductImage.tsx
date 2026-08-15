@@ -48,6 +48,14 @@ export const ProductImage: React.FC<ProductImageProps> = ({
     return colors[Math.abs(hash) % colors.length];
   };
 
+  const resolveSrc = (path: string) => {
+    if (path.startsWith('/') && !path.startsWith('http')) {
+      const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+      return `${base}${path}`;
+    }
+    return path;
+  };
+
   return (
     <div 
       className={`relative rounded-2xl flex items-center justify-center shrink-0 overflow-hidden select-none transition-transform duration-300 ${sizeClasses[size]} ${className}`}
@@ -62,7 +70,7 @@ export const ProductImage: React.FC<ProductImageProps> = ({
       {/* Main Image */}
       {!hasError ? (
         <img
-          src={src}
+          src={resolveSrc(src)}
           alt={alt}
           loading="lazy"
           decoding="async"

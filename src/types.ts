@@ -44,6 +44,9 @@ export interface Product {
   highlights: string[];
   requirements?: string;
   faq?: { question: string; answer: string }[];
+  seoTitle?: string;
+  seoDescription?: string;
+  imageAlt?: string;
 }
 
 export interface CartItem {

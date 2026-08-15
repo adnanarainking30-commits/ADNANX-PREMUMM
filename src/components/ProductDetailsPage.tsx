@@ -8,29 +8,42 @@ import {
   Phone,
   ArrowLeft,
   Star,
-  Clock
+  Clock,
+  Sparkles
 } from 'lucide-react';
-import { Product, Currency } from '../types';
-import { CATEGORIES } from '../data/products';
+import { Product, Currency, ProductCategory } from '../types';
+import { CATEGORIES, PRODUCTS } from '../data/products';
 import { formatPrice, generateDirectWhatsAppOrderLink, WHATSAPP_DISPLAY } from '../utils/helpers';
 import { ProductImage } from './ProductImage';
+import { ProductCard } from './ProductCard';
+import { getProductSEO } from '../data/seoData';
 
 interface ProductDetailsPageProps {
   product: Product;
   currency?: Currency;
   onBackToProducts: () => void;
+  onViewProduct?: (product: Product, defaultPlanIndex?: number) => void;
+  onNavigateCategory?: (category: ProductCategory) => void;
 }
 
 export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
   product,
   currency = 'PKR',
-  onBackToProducts
+  onBackToProducts,
+  onViewProduct,
+  onNavigateCategory
 }) => {
   const [selectedPlanIndex, setSelectedPlanIndex] = useState<number>(0);
   const selectedPlan = product.plans[selectedPlanIndex] || product.plans[0];
   const categoryObj = CATEGORIES.find(c => c.id === product.category);
+  const seo = getProductSEO(product);
 
   const whatsappLink = generateDirectWhatsAppOrderLink(product, selectedPlan, currency);
+
+  // Related products from the same category
+  const relatedProducts = PRODUCTS.filter(
+    p => p.category === product.category && p.id !== product.id
+  ).slice(0, 3);
 
   return (
     <div id="product-details-page" className="w-full bg-slate-50/70 dark:bg-[#08090d] py-6 sm:py-10 transition-colors duration-200">
@@ -46,15 +59,23 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
             <span>Back to Products</span>
           </button>
 
-          <div className="hidden sm:flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
-            <span className="hover:text-slate-900 dark:hover:text-white cursor-pointer" onClick={onBackToProducts}>Home</span>
+          <nav aria-label="Breadcrumb" className="hidden sm:flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+            <button 
+              onClick={onBackToProducts}
+              className="hover:text-slate-900 dark:hover:text-white cursor-pointer font-medium"
+            >
+              Home
+            </button>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="hover:text-slate-900 dark:hover:text-white cursor-pointer" onClick={onBackToProducts}>
+            <button 
+              onClick={() => onNavigateCategory ? onNavigateCategory(product.category) : onBackToProducts()}
+              className="hover:text-slate-900 dark:hover:text-white cursor-pointer font-medium"
+            >
               {categoryObj?.label || 'Products'}
-            </span>
+            </button>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-slate-900 dark:text-white font-bold truncate max-w-[200px]">{product.name}</span>
-          </div>
+            <span className="text-slate-900 dark:text-white font-bold truncate max-w-[220px]">{product.name}</span>
+          </nav>
         </div>
 
         {/* Showcase Card */}
@@ -65,7 +86,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
             <div className="w-full aspect-square max-w-sm rounded-2xl bg-slate-50 dark:bg-[#181d28] border border-slate-200 dark:border-slate-800 p-8 flex flex-col items-center justify-center relative overflow-hidden shadow-inner">
               <ProductImage
                 src={product.image}
-                alt={product.name}
+                alt={seo.imageAlt || product.imageAlt || product.name}
                 fallbackInitials={product.fallbackInitials}
                 bgColor={product.iconBgColor}
                 size="xl"
@@ -111,7 +132,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
                 </div>
               </div>
 
-              {/* Title */}
+              {/* Title (H1 Heading) */}
               <h1 className="font-heading font-black text-2xl sm:text-3xl text-slate-900 dark:text-white leading-tight">
                 {product.name}
               </h1>
@@ -218,7 +239,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
         </div>
 
         {/* Bottom Trust Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
           <div className="p-4 rounded-2xl bg-white dark:bg-[#12151e] border border-slate-200 dark:border-slate-800 flex items-center gap-3 shadow-xs">
             <div className="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/50 border border-red-100 dark:border-red-900/50 flex items-center justify-center shrink-0">
               <Zap className="w-5 h-5 text-red-600 dark:text-red-400" />
@@ -250,7 +271,44 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
           </div>
         </div>
 
+        {/* Related Products in this Category */}
+        {relatedProducts.length > 0 && (
+          <section className="mb-8">
+            <div className="flex items-center justify-between mb-4">
+              <h2 className="font-heading font-black text-lg sm:text-xl text-slate-900 dark:text-white uppercase tracking-wide">
+                Related {categoryObj?.label || 'Products'}
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {relatedProducts.map((relProd) => (
+                <ProductCard
+                  key={relProd.id}
+                  product={relProd}
+                  currency={currency}
+                  onViewDetails={(p, planIdx) => {
+                    if (onViewProduct) {
+                      onViewProduct(p, planIdx);
+                    }
+                  }}
+                />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Reseller Disclaimer */}
+        <div className="p-4 rounded-2xl bg-slate-100 dark:bg-[#151924] border border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400 text-center leading-relaxed">
+          <p className="font-semibold text-slate-700 dark:text-slate-300 mb-1">
+            ADNANX PREMIUM Reseller Disclaimer:
+          </p>
+          <p>
+            ADNANX PREMIUM is an independent digital services reseller/store. Product names and trademarks belong to their respective owners. We are not affiliated with or endorsed by third-party brands unless explicitly stated.
+          </p>
+        </div>
+
       </div>
     </div>
   );
 };
+

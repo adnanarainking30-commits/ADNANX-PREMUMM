@@ -19,7 +19,22 @@ import {
 import { ProductCategory, Theme } from '../types';
 import { WHATSAPP_LINK_DIRECT, WHATSAPP_DISPLAY } from '../utils/helpers';
 
-export type ActivePage = 'home' | 'products' | 'categories' | 'offers' | 'support' | 'about' | 'product-details';
+export type ActivePage = 
+  | 'home' 
+  | 'products' 
+  | 'categories' 
+  | 'offers' 
+  | 'support' 
+  | 'about' 
+  | 'product-details'
+  | 'ai-tools'
+  | 'ai-video-tools'
+  | 'ai-voice-tools'
+  | 'design-tools'
+  | 'education-tools'
+  | 'streaming-services'
+  | 'digital-subscriptions'
+  | 'digital-services';
 
 interface HeaderProps {
   activePage: ActivePage;

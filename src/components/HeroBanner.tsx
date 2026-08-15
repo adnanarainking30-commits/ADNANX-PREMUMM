@@ -99,7 +99,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopNow }) => {
           <div className="lg:col-span-5 flex items-center justify-center relative">
             <div className="relative w-full max-w-md aspect-[5/4] flex items-center justify-center p-2 group">
               <img
-                src="/hero-store-isometric.svg"
+                src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/hero-store-isometric.svg`}
                 alt="ADNANX Digital Online Shop 3D Isometric Store"
                 className="w-full h-full object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.08)] dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.5)] transition-transform duration-300 group-hover:scale-102"
               />
